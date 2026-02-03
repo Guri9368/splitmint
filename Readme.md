@@ -6,6 +6,11 @@ It allows users to create groups, add shared expenses, and automatically calcula
 This project is built to demonstrate real-world full-stack development using the MERN stack.
 
 ---
+<img width="1919" height="934" alt="image" src="https://github.com/user-attachments/assets/4442d6e1-a856-4ada-984d-8fb499b5a0d5" />
+
+
+<img width="1919" height="927" alt="image" src="https://github.com/user-attachments/assets/b33ca5cd-57e1-4474-8b68-293a27842fa7" />
+
 
 ## 🚀 Features Implemented (Current Status)
 
@@ -163,4 +168,5 @@ AI-based expense parsing (MintSense)
 Deployment (Render + Vercel)
 
 👨‍💻 Author
+
 Gurmeet Singh Rathor
